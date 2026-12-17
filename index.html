@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff6b6b">
+  <meta name="description" content="Una invitación especial para celebrar la llegada de nuestro pequeño príncipe.">
+  <title>Baby Shower | Nuestro pequeño príncipe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Pacifico&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-one"></span><span class="orb orb-two"></span><span class="orb orb-three"></span>
+  </div>
+  <div class="sparkle-layer" id="sparkles" aria-hidden="true"></div>
+
+  <main class="scene">
+    <div class="topline"><span class="tiny-star">✦</span> UNA CELEBRACIÓN LLENA DE AMOR <span class="tiny-star">✦</span></div>
+    <section class="invite-shell" aria-label="Invitación digital de Baby Shower">
+      <div class="cover" id="cover">
+        <div class="cover-inner">
+          <div class="cover-badge">✦ UNA GRAN AVENTURA ESTÁ POR COMENZAR ✦</div>
+          <div class="baby-art" aria-hidden="true">
+            <div class="moon">☾</div>
+            <div class="cloud cloud-a">☁</div><div class="cloud cloud-b">☁</div>
+            <div class="star star-a">✦</div><div class="star star-b">✧</div><div class="star star-c">✦</div>
+            <div class="teddy">🧸</div>
+            <div class="toy toy-one">🪁</div><div class="toy toy-two">🍼</div>
+            <div class="balloon balloon-a"></div><div class="balloon balloon-b"></div>
+            <div class="blocks"><span>B</span><span>A</span><span>Y</span></div>
+            <div class="footprints">👣</div>
+          </div>
+          <p class="script">¡Es un niño!</p>
+          <h1>Baby<br><span>Shower</span></h1>
+          <p class="cover-sub">Celebramos la llegada de nuestro pequeño príncipe</p>
+          <div class="cover-names">UN BEBÉ · INFINITO AMOR</div>
+          <button class="open-btn" id="openBtn">DESCUBRIR INVITACIÓN <span>✦</span></button>
+          <div class="cover-footer">AZUL · ESTRELLAS · TERNURA · ALEGRÍA</div>
+        </div>
+      </div>
+
+      <article class="inside" id="inside">
+        <header class="inside-head">
+          <span class="eyebrow">¡PREPÁRATE PARA UNA GRAN AVENTURA!</span>
+          <h2>Un príncipe está<br><em>por llegar</em></h2>
+          <p>Con mucha alegría queremos celebrar la llegada de nuestro pequeño campeón.</p>
+        </header>
+        <div class="detail-grid">
+          <div class="detail-card">
+            <span class="detail-icon">📅</span><small>FECHA</small>
+            <strong id="eventDate">Sábado, 24 de enero</strong>
+          </div>
+          <div class="detail-card">
+            <span class="detail-icon">🕓</span><small>HORA</small>
+            <strong id="eventTime">4:00 p. m.</strong>
+          </div>
+          <div class="detail-card wide">
+            <span class="detail-icon">📍</span><small>LUGAR</small>
+            <strong id="eventPlace">Jardín de los Sueños</strong>
+            <span id="eventAddress">Av. de la Alegría 123 · Tu ciudad</span>
+          </div>
+        </div>
+        <div class="message">
+          <span class="message-heart">★</span>
+          <p>Habrá juegos, sorpresas y mucho cariño para celebrar al pequeño que pronto llenará nuestras vidas de felicidad.</p>
+          <strong>¡Ven a celebrar con nosotros!</strong>
+        </div>
+        <div class="countdown-wrap">
+          <span>FALTA MUY POQUITO</span>
+          <div class="countdown" id="countdown">
+            <div><b id="days">00</b><small>DÍAS</small></div>
+            <div><b id="hours">00</b><small>HRS</small></div>
+            <div><b id="minutes">00</b><small>MIN</small></div>
+            <div><b id="seconds">00</b><small>SEG</small></div>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="rsvp-btn" id="rsvpBtn" href="https://wa.me/?text=¡Hola!%20Confirmo%20mi%20asistencia%20al%20Baby%20Shower." target="_blank" rel="noopener">CONFIRMAR ASISTENCIA <span>♥</span></a>
+          <button class="music-btn" id="musicBtn" aria-label="Activar sonido">♫ <span>SONIDO</span></button>
+        </div>
+        <footer class="inside-footer">PEQUEÑAS MANITAS · GRANDES SUEÑOS · MUCHO AMOR ✨</footer>
+      </article>
+    </section>
+    <p class="hint" id="hint">Toca “Abrir invitación” para descubrir la sorpresa</p>
+  </main>
+  <audio id="backgroundMusic" src="assets/baby-shower-audio.mp3" preload="auto"></audio>
+  <div class="toast" id="toast" role="status">¡Gracias por compartir este momento! 💛</div>
+  <script src="js/app.js"></script>
+</body>
+</html>
